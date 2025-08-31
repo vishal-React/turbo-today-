@@ -1,0 +1,6 @@
+/* Reset styles */
+@import "tailwindcss/preflight";
+
+/* Tailwind utility classes */
+@tailwind utilities;
+@import "tailwindcss";

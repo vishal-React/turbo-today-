@@ -1,0 +1,13 @@
+{
+  "name": "@repo/api-services",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "exports": {
+    "./axios": "./src/configs/axios.ts",
+    "./queryClient": "./src/configs/tanstackquery.ts"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.59.15",
+    "axios": "^1.11.0"
+  }
+}
