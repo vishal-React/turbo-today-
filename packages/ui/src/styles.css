@@ -1,6 +1,2 @@
-/* Reset styles */
-@import "tailwindcss/preflight";
-
-/* Tailwind utility classes */
-@tailwind utilities;
+/* src/styles.css in your UI package */
 @import "tailwindcss";

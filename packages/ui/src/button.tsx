@@ -11,7 +11,7 @@ interface ButtonProps {
 export const Button = ({ children, className, appName }: ButtonProps) => {
   return (
     <button
-      className='bg-amber-800'
+      className='bg-amber-600 p-4 w-full '
       onClick={() => alert(`Hello from your ${appName} app!`)}
     >
       {children}

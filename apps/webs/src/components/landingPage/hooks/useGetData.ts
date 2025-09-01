@@ -1,4 +1,4 @@
-import { baseApi } from "@repo/api-services/axios";
+import { baseApi } from "@repo/api-services/configs/axios.ts";
 import { useQuery } from "@tanstack/react-query";
 import type { Person } from "../landingPage.types";
 
